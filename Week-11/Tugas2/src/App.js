@@ -4,7 +4,7 @@ function App() {
   const [time, setTime] = useState("TIME");
 
   function getTime() {
-    let currentTime = new Date().toLocaleTimeString();
+    let currentTime = new Date().toLocaleTimeString("en-US");
     console.log(currentTime);
     setTime(currentTime);
   }

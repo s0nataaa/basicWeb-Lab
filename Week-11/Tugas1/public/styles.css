@@ -55,3 +55,41 @@ button:hover {
 button:active {
   transform: scale(0.95);
 }
+
+.info {
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+}
+
+.shop {
+  margin-top: 1.5rem;
+}
+
+.upgrade {
+  font-size: 1.1rem;
+  background-color: transparent;
+  color: var(--yellow);
+}
+
+.upgrade:hover:not(:disabled) {
+  background-color: var(--yellow);
+  color: var(--maroon);
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+button:disabled:hover {
+  background-color: transparent;
+  color: var(--yellow);
+}
+
+.reset {
+  margin-top: 2rem;
+  font-size: 1rem;
+  padding: 0.3rem 1rem;
+  background-color: transparent;
+  color: var(--yellow);
+}
