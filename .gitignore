@@ -3,3 +3,5 @@
 *.py
 *.csv
 *.c
+
+node_modules
